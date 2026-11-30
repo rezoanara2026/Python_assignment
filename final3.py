@@ -17,7 +17,7 @@ for i in numbers:
 selected = numbers[1:8:2]
 print(non_negative)
 print(unique)
-print("Sum of all non-negative numbers: ",even_sum)
+print("Sum of all  even non-negative numbers: ",even_sum)
 print("Count of negative nymbers: ",count)
 print(selected)
 
